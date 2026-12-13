@@ -1,9 +1,10 @@
 # RbiMitra data check: one polite read of the RBI's own pages, once a day.
 #
-# It reads https://www.rbi.org.in/ once a day (policy rates, deposit and lending rates,
-# call money, exchange rates, government paper) and the Weekly Statistical Supplement
-# only on Saturdays, then commits the small data file the page reads. That is the RBI's
-# own publishing cadence, not faster. Nothing here needs a token or a paid plan.
+# refresh.mjs reads https://www.rbi.org.in/ once a day (policy rates, deposit and lending
+# rates, call money, exchange rates, government paper) and the Weekly Statistical
+# Supplement only on Saturdays, then writes data.live.json, which this job commits. That
+# is the RBI's own publishing cadence, not faster. Nothing here needs a token or a paid
+# plan; the only secret is the repository's own GITHUB_TOKEN.
 name: refresh
 on:
   schedule:
@@ -25,8 +26,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Fetch the checker
-        run: curl -fsSL https://rbimitra-preview.surge.sh/refresh.mjs -o refresh.mjs
       - name: Read the RBI's pages once
         run: node refresh.mjs
       - name: Commit the data file
