@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "checked_at": "2026-12-13T01:50:12.874Z",
+  "ok": true,
+  "last_good_at": "2026-12-13T01:50:12.874Z",
+  "checks": [
+    {
+      "name": "home",
+      "label": "RBI homepage: policy rates, deposit and lending rates, exchange rates, government paper",
+      "ok": true,
+      "at": "2026-12-13T01:50:12.874Z",
+      "error": null
+    },
+    {
+      "name": "wss",
+      "label": "Weekly Statistical Supplement: scheduled commercial banks in India",
+      "ok": true,
+      "at": "2026-12-13T01:50:12.874Z",
+      "error": null,
+      "release": "2026-2027/1702",
+      "date": "Dec 11, 2026"
+    }
+  ],
+  "values": {
+    "policy": {
+      "repo": 6,
+      "sdf": 5.75,
+      "msf": 6.25,
+      "bank_rate": 6.25,
+      "rev_repo": 3.35,
+      "crr": 3,
+      "slr": 18
+    },
+    "rates": {
+      "savings": 2.5,
+      "term_lo": 6,
+      "term_hi": 6.8,
+      "base_lo": 8.4,
+      "base_hi": 10,
+      "mclr_lo": 7.85,
+      "mclr_hi": 8.2,
+      "call_lo": 4.8,
+      "call_hi": 5.95,
+      "call_as_on": "December 10, 2026",
+      "gsec_as_on": "December 10, 2026",
+      "fx": [
+        [
+          1,
+          "USD",
+          92.7024
+        ],
+        [
+          1,
+          "GBP",
+          119.6587
+        ],
+        [
+          1,
+          "EUR",
+          99.885
+        ],
+        [
+          100,
+          "JPY",
+          57.38
+        ],
+        [
+          1,
+          "AED",
+          25.2392
+        ],
+        [
+          10000,
+          "IDR",
+          50.2965
+        ],
+        [
+          1,
+          "RUB",
+          1.1223
+        ]
+      ],
+      "gsec": [
+        [
+          "6.20% GS 2029",
+          6.9468
+        ],
+        [
+          "6.53% GS 2031",
+          7.0999
+        ],
+        [
+          "6.94% GS 2036",
+          7.2519
+        ],
+        [
+          "7.06% GS 2041",
+          7.4036
+        ],
+        [
+          "7.63% GS 2056",
+          7.6757
+        ]
+      ],
+      "tbill": [
+        [
+          "91",
+          6.1449
+        ],
+        [
+          "182",
+          6.6486
+        ],
+        [
+          "364",
+          6.7478
+        ]
+      ],
+      "fx_as_at": "December 11, 2026"
+    },
+    "home": {
+      "read_at": "2026-12-13T01:50:14.246Z"
+    },
+    "bank": {
+      "dep": 28335254,
+      "demand": 3491913,
+      "time": 24843341,
+      "borrow": 1040934,
+      "odtl": 1325887,
+      "credit": 23488536,
+      "food": 137906,
+      "nonfood": 23350630,
+      "dep_yoy": 16.8,
+      "credit_yoy": 20.3,
+      "as_on": "Nov. 30, 2026"
+    },
+    "wss": {
+      "date": "Dec 11, 2026",
+      "release": "2026-2027/1702"
+    }
+  }
+}
