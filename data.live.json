@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T10:39:56.897Z",
+  "checked_at": "2026-12-16T06:23:40.015Z",
   "ok": true,
-  "last_good_at": "2026-12-15T10:39:56.897Z",
+  "last_good_at": "2026-12-16T06:23:40.015Z",
   "checks": [
     {
       "name": "home",
       "label": "RBI homepage: policy rates, deposit and lending rates, exchange rates, government paper",
       "ok": true,
-      "at": "2026-12-15T10:39:56.897Z",
+      "at": "2026-12-16T06:23:40.015Z",
       "error": null
     },
     {
@@ -41,8 +41,8 @@
       "mclr_lo": 7.85,
       "mclr_hi": 8.2,
       "call_lo": 4.8,
-      "call_hi": 6,
-      "call_as_on": "December 14, 2026",
+      "call_hi": 6.35,
+      "call_as_on": "December 15, 2026",
       "gsec_as_on": "December 14, 2026",
       "fx": [
         [
@@ -120,7 +120,7 @@
       "fx_as_at": "December 15, 2026"
     },
     "home": {
-      "read_at": "2026-12-15T10:39:59.142Z"
+      "read_at": "2026-12-16T06:23:41.585Z"
     },
     "bank": {
       "dep": 28335254,
