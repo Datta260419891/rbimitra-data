@@ -1,25 +1,24 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-18T18:00:02.561Z",
+  "checked_at": "2026-12-19T17:29:20.175Z",
   "ok": true,
-  "last_good_at": "2026-12-18T18:00:02.561Z",
+  "last_good_at": "2026-12-19T17:29:20.175Z",
   "checks": [
     {
       "name": "home",
       "label": "RBI homepage: policy rates, deposit and lending rates, exchange rates, government paper",
       "ok": true,
-      "at": "2026-12-18T18:00:02.561Z",
+      "at": "2026-12-19T17:29:20.175Z",
       "error": null
     },
     {
       "name": "wss",
       "label": "Weekly Statistical Supplement: scheduled commercial banks in India",
       "ok": true,
-      "at": "2026-12-13T01:50:12.874Z",
+      "at": "2026-12-19T17:29:20.175Z",
       "error": null,
-      "skipped": "weekly check; not due today",
-      "release": "2026-2027/1702",
-      "date": "Dec 11, 2026"
+      "release": "2026-2027/1742",
+      "date": "Dec 18, 2026"
     }
   ],
   "values": {
@@ -120,7 +119,7 @@
       "fx_as_at": "December 18, 2026"
     },
     "home": {
-      "read_at": "2026-12-18T18:00:03.973Z"
+      "read_at": "2026-12-19T17:29:21.634Z"
     },
     "bank": {
       "dep": 28335254,
@@ -136,8 +135,8 @@
       "as_on": "Nov. 30, 2026"
     },
     "wss": {
-      "date": "Dec 11, 2026",
-      "release": "2026-2027/1702"
+      "date": "Dec 18, 2026",
+      "release": "2026-2027/1742"
     }
   }
 }
