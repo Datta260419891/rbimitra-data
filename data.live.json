@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-19T17:29:20.175Z",
+  "checked_at": "2026-12-20T17:38:36.381Z",
   "ok": true,
-  "last_good_at": "2026-12-19T17:29:20.175Z",
+  "last_good_at": "2026-12-20T17:38:36.381Z",
   "checks": [
     {
       "name": "home",
       "label": "RBI homepage: policy rates, deposit and lending rates, exchange rates, government paper",
       "ok": true,
-      "at": "2026-12-19T17:29:20.175Z",
+      "at": "2026-12-20T17:38:36.381Z",
       "error": null
     },
     {
@@ -17,6 +17,7 @@
       "ok": true,
       "at": "2026-12-19T17:29:20.175Z",
       "error": null,
+      "skipped": "weekly check; not due today",
       "release": "2026-2027/1742",
       "date": "Dec 18, 2026"
     }
@@ -119,7 +120,7 @@
       "fx_as_at": "December 18, 2026"
     },
     "home": {
-      "read_at": "2026-12-19T17:29:21.634Z"
+      "read_at": "2026-12-20T17:38:37.762Z"
     },
     "bank": {
       "dep": 28335254,
