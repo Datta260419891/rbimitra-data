@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-20T17:38:36.381Z",
-  "ok": true,
+  "checked_at": "2026-12-21T21:32:16.919Z",
+  "ok": false,
   "last_good_at": "2026-12-20T17:38:36.381Z",
   "checks": [
     {
       "name": "home",
       "label": "RBI homepage: policy rates, deposit and lending rates, exchange rates, government paper",
-      "ok": true,
-      "at": "2026-12-20T17:38:36.381Z",
-      "error": null
+      "ok": false,
+      "at": "2026-12-21T21:32:16.919Z",
+      "error": "homepage: deposit / lending / call rates not readable"
     },
     {
       "name": "wss",
