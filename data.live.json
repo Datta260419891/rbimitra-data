@@ -1,25 +1,24 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-25T19:14:12.005Z",
+  "checked_at": "2026-12-26T17:56:48.796Z",
   "ok": true,
-  "last_good_at": "2026-12-25T19:14:12.005Z",
+  "last_good_at": "2026-12-26T17:56:48.796Z",
   "checks": [
     {
       "name": "home",
       "label": "RBI homepage: policy rates, deposit and lending rates, exchange rates, government paper",
       "ok": true,
-      "at": "2026-12-25T19:14:12.005Z",
+      "at": "2026-12-26T17:56:48.796Z",
       "error": null
     },
     {
       "name": "wss",
       "label": "Weekly Statistical Supplement: scheduled commercial banks in India",
       "ok": true,
-      "at": "2026-12-19T17:29:20.175Z",
+      "at": "2026-12-26T17:56:48.796Z",
       "error": null,
-      "skipped": "weekly check; not due today",
-      "release": "2026-2027/1742",
-      "date": "Dec 18, 2026"
+      "release": "2026-2027/1778",
+      "date": "Dec 25, 2026"
     }
   ],
   "values": {
@@ -120,24 +119,24 @@
       "fx_as_at": "December 24, 2026"
     },
     "home": {
-      "read_at": "2026-12-25T19:14:13.606Z"
+      "read_at": "2026-12-26T17:56:50.362Z"
     },
     "bank": {
-      "dep": 28335254,
-      "demand": 3491913,
-      "time": 24843341,
-      "borrow": 1040934,
-      "odtl": 1325887,
-      "credit": 23488536,
-      "food": 137906,
-      "nonfood": 23350630,
-      "dep_yoy": 16.8,
-      "credit_yoy": 20.3,
-      "as_on": "Nov. 30, 2026"
+      "dep": 28049514,
+      "demand": 3356289,
+      "time": 24693225,
+      "borrow": 1050793,
+      "odtl": 1521522,
+      "credit": 23543536,
+      "food": 136455,
+      "nonfood": 23407081,
+      "dep_yoy": 16.2,
+      "credit_yoy": 19.5,
+      "as_on": "Dec. 15, 2026"
     },
     "wss": {
-      "date": "Dec 18, 2026",
-      "release": "2026-2027/1742"
+      "date": "Dec 25, 2026",
+      "release": "2026-2027/1778"
     }
   }
 }
