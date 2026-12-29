@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-28T23:15:23.349Z",
-  "ok": false,
-  "last_good_at": "2026-12-27T18:23:51.887Z",
+  "checked_at": "2026-12-29T20:39:55.125Z",
+  "ok": true,
+  "last_good_at": "2026-12-29T20:39:55.125Z",
   "checks": [
     {
       "name": "home",
       "label": "RBI homepage: policy rates, deposit and lending rates, exchange rates, government paper",
-      "ok": false,
-      "at": "2026-12-28T23:15:23.349Z",
-      "error": "homepage: deposit / lending / call rates not readable"
+      "ok": true,
+      "at": "2026-12-29T20:39:55.125Z",
+      "error": null
     },
     {
       "name": "wss",
@@ -41,66 +41,66 @@
       "mclr_lo": 7.95,
       "mclr_hi": 8.2,
       "call_lo": 4.8,
-      "call_hi": 6.3,
-      "call_as_on": "December 23, 2026",
-      "gsec_as_on": "December 23, 2026",
+      "call_hi": 6.15,
+      "call_as_on": "December 28, 2026",
+      "gsec_as_on": "December 28, 2026",
       "fx": [
         [
           1,
           "USD",
-          92.8311
+          93.6424
         ],
         [
           1,
           "GBP",
-          118.5506
+          119.6325
         ],
         [
           1,
           "EUR",
-          99.2074
+          99.8837
         ],
         [
           100,
           "JPY",
-          57.35
+          57.53
         ],
         [
           1,
           "AED",
-          25.2746
+          25.4958
         ],
         [
           10000,
           "IDR",
-          50.3524
+          50.6499
         ],
         [
           1,
           "RUB",
-          1.1307
+          1.1407
         ]
       ],
       "gsec": [
         [
           "6.20% GS 2029",
-          6.8404
+          6.8883
         ],
         [
           "6.53% GS 2031",
-          7.1257
+          7.1414
         ],
         [
           "6.94% GS 2036",
-          7.2472
+          7.2724
         ],
         [
           "7.06% GS 2041",
-          7.4032
+          7.4325
         ],
         [
           "7.63% GS 2056",
-          7.7813
+          7.7272
         ]
       ],
       "tbill": [
@@ -117,10 +117,10 @@
           null
         ]
       ],
-      "fx_as_at": "December 24, 2026"
+      "fx_as_at": "December 29, 2026"
     },
     "home": {
-      "read_at": "2026-12-27T18:23:53.398Z"
+      "read_at": "2026-12-29T20:39:56.294Z"
     },
     "bank": {
       "dep": 28049514,
