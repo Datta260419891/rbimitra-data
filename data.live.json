@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T20:27:15.242Z",
+  "checked_at": "2027-01-01T20:43:23.312Z",
   "ok": false,
   "last_good_at": "2026-12-30T23:44:54.376Z",
   "checks": [
@@ -8,8 +8,8 @@
       "name": "home",
       "label": "RBI homepage: policy rates, deposit and lending rates, exchange rates, government paper",
       "ok": false,
-      "at": "2026-12-31T20:27:15.242Z",
-      "error": "HTTP 418"
+      "at": "2027-01-01T20:43:23.312Z",
+      "error": "homepage: could not read Policy Repo Rate"
     },
     {
       "name": "wss",
